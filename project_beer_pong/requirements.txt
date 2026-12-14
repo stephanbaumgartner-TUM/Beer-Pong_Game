@@ -1,0 +1,3 @@
+# Python-Pakete des Projekts, jeweils mit fester Version (z. B. numpy==2.1.3).
+# Jede Person trägt hier ein, was ihr Code braucht.
+# Installation: pip install -r requirements.txt
