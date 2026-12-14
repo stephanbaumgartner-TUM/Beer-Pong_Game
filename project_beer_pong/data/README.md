@@ -9,6 +9,7 @@ Alles andere, was Code erzeugt, gehört nach `results/`.
 | Pfad | Inhalt | Teilaufgabe | In Git |
 | --- | --- | --- | --- |
 | `landing_positions.csv` | Gemessene Landepunkte, eine Zeile je Wurf | 2b | ja |
+| `reference_points.csv` | Gemessene Weltkoordinaten der Referenzpunkte für die Kalibrierung (anlegen, sobald gemessen) | 4a | ja |
 | `videos_raw/cam1/`, `videos_raw/cam2/` | Ungeschnittene Aufnahmen | 2b | nein |
 | `videos/cam1/`, `videos/cam2/` | Geschnittene Videos | 2c | nein |
 | `frames/trajNNN/camK/` | Einzelbilder | 2c | nein |

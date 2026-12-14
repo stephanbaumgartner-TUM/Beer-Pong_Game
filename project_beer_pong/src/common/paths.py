@@ -19,6 +19,7 @@ LABELS = DATA / "labels"                        # label text files (task 3a)
 CALIBRATION = DATA / "calibration"              # calibration recordings (task 4a)
 TESTSETS = DATA / "task8_testsets"              # given test sets and camera parameters
 LANDING_POSITIONS = DATA / "landing_positions.csv"   # measured landing positions (task 2b)
+REFERENCE_POINTS = DATA / "reference_points.csv"     # measured world points for calibration (task 4a)
 
 # --- everything produced by code --------------------------------------------
 MODELS = PROJECT_ROOT / "models"
