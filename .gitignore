@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------------------
+# Beer-Pong-Projekt: grosse Dateien bleiben lokal und liegen nicht in Git.
+# Die Ordner selbst bleiben ueber .gitkeep und README.md erhalten.
+# ---------------------------------------------------------------------------
+project_beer_pong/data/videos_raw/**
+project_beer_pong/data/videos/**
+project_beer_pong/data/frames/**
+project_beer_pong/data/calibration/**
+project_beer_pong/data/task8_testsets/**
+project_beer_pong/models/**
+!project_beer_pong/data/**/
+!project_beer_pong/**/.gitkeep
+!project_beer_pong/**/README.md
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
